@@ -94,77 +94,94 @@
       "ok": 2,
       "total": 2,
       "seconds": 21.4
+    },
+    {
+      "at": "2026-12-03T23:32:46.401673+00:00",
+      "stages": [
+        "edgar",
+        "prices",
+        "screen",
+        "crypto",
+        "calendar",
+        "confirmed",
+        "policy",
+        "brief",
+        "dashboard"
+      ],
+      "ok": 9,
+      "total": 9,
+      "seconds": 122.5
     }
   ],
   "stages": {
     "edgar": {
-      "at": "2026-12-03T16:13:02.457493+00:00",
+      "at": "2026-12-03T23:30:43.854533+00:00",
       "result": {
-        "days": 6,
-        "filings": 6,
-        "above_threshold": 5,
+        "days": 1,
+        "filings": 0,
+        "above_threshold": 0,
         "covered_through": "2026-12-02"
       },
       "covered_through": "2026-12-02",
       "ok": true,
-      "seconds": 11.36
+      "seconds": 0.69
     },
     "prices": {
-      "at": "2026-12-03T16:12:51.920724+00:00",
+      "at": "2026-12-03T23:30:44.548257+00:00",
       "result": {
         "tickers_with_bars": 39
       },
       "ok": true,
-      "seconds": 0.04
+      "seconds": 25.57
     },
     "screen": {
-      "at": "2026-12-03T16:12:51.959467+00:00",
+      "at": "2026-12-03T23:31:10.118811+00:00",
       "result": {
         "rows": 34
       },
       "ok": true,
-      "seconds": 0.04
+      "seconds": 0.02
     },
     "crypto": {
-      "at": "2026-12-03T16:12:51.998460+00:00",
+      "at": "2026-12-03T23:31:10.139713+00:00",
       "result": {
         "assets": 4,
         "crowded": []
       },
       "ok": true,
-      "seconds": 0.58
+      "seconds": 0.3
     },
     "calendar": {
-      "at": "2026-12-03T16:12:52.582871+00:00",
+      "at": "2026-12-03T23:31:10.435283+00:00",
       "result": {
         "rows": 34,
         "projected": 26
       },
       "ok": true,
-      "seconds": 0.06
+      "seconds": 13.37
     },
     "confirmed": {
-      "at": "2026-12-03T16:12:52.669915+00:00",
+      "at": "2026-12-03T23:31:23.806409+00:00",
       "result": {
         "rows": 27,
         "confirmed": 5
       },
       "ok": true,
-      "seconds": 0.01
+      "seconds": 76.4
     },
     "policy": {
-      "at": "2026-12-03T16:12:52.677435+00:00",
+      "at": "2026-12-03T23:32:40.206542+00:00",
       "result": {
         "documents": 20,
         "open_comment": 3
       },
       "ok": true,
-      "seconds": 4.62
+      "seconds": 5.42
     },
     "brief": {
-      "at": "2026-12-03T16:13:13.813218+00:00",
+      "at": "2026-12-03T23:32:45.622322+00:00",
       "result": {
-        "days": 6,
+        "days": 1,
         "kept": 0,
         "discarded": 0,
         "faults": [],
@@ -172,10 +189,10 @@
       },
       "covered_through": "2026-12-02",
       "ok": true,
-      "seconds": 10.04
+      "seconds": 0.76
     },
     "dashboard": {
-      "at": "2026-12-03T16:12:57.878713+00:00",
+      "at": "2026-12-03T23:32:46.382187+00:00",
       "result": {
         "kb": 99
       },
