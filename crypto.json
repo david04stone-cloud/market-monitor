@@ -1,0 +1,62 @@
+[
+  {
+    "asset": "BTC",
+    "mark": 54381.0,
+    "prev_day": 59711.0,
+    "day_pct": -8.93,
+    "excess_vs_btc_pct": null,
+    "funding_hourly": 1.25e-05,
+    "funding_annual_pct": 10.95,
+    "oi_base": 49463.9034400001,
+    "oi_notional_usd": 2689896532.97,
+    "premium_bps": -3.09,
+    "day_volume_usd": 12573258118.403826,
+    "crowding": "neutral",
+    "note": ""
+  },
+  {
+    "asset": "ETH",
+    "mark": 1613.6,
+    "prev_day": 1669.1,
+    "day_pct": -3.33,
+    "excess_vs_btc_pct": 5.6,
+    "funding_hourly": 1.25e-05,
+    "funding_annual_pct": 10.95,
+    "oi_base": 801639.2673999992,
+    "oi_notional_usd": 1293525121.88,
+    "premium_bps": -5.45,
+    "day_volume_usd": 2502982932.7826476,
+    "crowding": "neutral",
+    "note": ""
+  },
+  {
+    "asset": "SOL",
+    "mark": 68.388,
+    "prev_day": 72.241,
+    "day_pct": -5.33,
+    "excess_vs_btc_pct": 3.6,
+    "funding_hourly": 1.25e-05,
+    "funding_annual_pct": 10.95,
+    "oi_base": 4412163.700000001,
+    "oi_notional_usd": 301739051.12,
+    "premium_bps": -7.37,
+    "day_volume_usd": 694664578.4842104,
+    "crowding": "neutral",
+    "note": ""
+  },
+  {
+    "asset": "HYPE",
+    "mark": 65.6603,
+    "prev_day": 66.618,
+    "day_pct": -1.44,
+    "excess_vs_btc_pct": 7.49,
+    "funding_hourly": -7.56026e-05,
+    "funding_annual_pct": -66.23,
+    "oi_base": 18601953.040000003,
+    "oi_notional_usd": 1221409817.19,
+    "premium_bps": -5.46,
+    "day_volume_usd": 1124597745.228938,
+    "crowding": "crowded short",
+    "note": ""
+  }
+]

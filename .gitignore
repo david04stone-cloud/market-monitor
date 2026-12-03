@@ -1,0 +1,14 @@
+# Caches — all re-fetchable, and EDGAR keeps filings permanently
+prices/
+raw/
+submissions/
+policy_cache/
+nasdaq_cal/
+__pycache__/
+*.pyc
+
+# Generated page — the published artifact is the canonical copy
+dashboard.html
+index.html
+positions_demo.json
+run.out

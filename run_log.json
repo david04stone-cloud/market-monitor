@@ -1,0 +1,186 @@
+{
+  "runs": [
+    {
+      "at": "2026-12-03T15:55:20.888150+00:00",
+      "stages": [
+        "edgar",
+        "prices",
+        "screen",
+        "crypto",
+        "calendar",
+        "confirmed",
+        "policy",
+        "brief",
+        "dashboard"
+      ],
+      "ok": 9,
+      "total": 9,
+      "seconds": 7.1
+    },
+    {
+      "at": "2026-12-03T15:55:39.427069+00:00",
+      "stages": [
+        "edgar",
+        "prices",
+        "screen",
+        "crypto",
+        "calendar",
+        "confirmed",
+        "policy",
+        "brief",
+        "dashboard"
+      ],
+      "ok": 9,
+      "total": 9,
+      "seconds": 6.3
+    },
+    {
+      "at": "2026-12-03T15:57:37.622777+00:00",
+      "stages": [
+        "edgar",
+        "prices",
+        "screen",
+        "crypto",
+        "calendar",
+        "confirmed",
+        "policy",
+        "brief",
+        "dashboard"
+      ],
+      "ok": 9,
+      "total": 9,
+      "seconds": 104.1
+    },
+    {
+      "at": "2026-12-03T16:12:51.363221+00:00",
+      "stages": [
+        "edgar",
+        "prices",
+        "screen",
+        "crypto",
+        "calendar",
+        "confirmed",
+        "policy",
+        "brief",
+        "dashboard"
+      ],
+      "ok": 9,
+      "total": 9,
+      "seconds": 7.8
+    },
+    {
+      "at": "2026-12-03T16:12:57.897144+00:00",
+      "stages": [
+        "edgar",
+        "prices",
+        "screen",
+        "crypto",
+        "calendar",
+        "confirmed",
+        "policy",
+        "brief",
+        "dashboard"
+      ],
+      "ok": 9,
+      "total": 9,
+      "seconds": 6.5
+    },
+    {
+      "at": "2026-12-03T16:13:23.852036+00:00",
+      "stages": [
+        "edgar",
+        "brief"
+      ],
+      "ok": 2,
+      "total": 2,
+      "seconds": 21.4
+    }
+  ],
+  "stages": {
+    "edgar": {
+      "at": "2026-12-03T16:13:02.457493+00:00",
+      "result": {
+        "days": 6,
+        "filings": 6,
+        "above_threshold": 5,
+        "covered_through": "2026-12-02"
+      },
+      "covered_through": "2026-12-02",
+      "ok": true,
+      "seconds": 11.36
+    },
+    "prices": {
+      "at": "2026-12-03T16:12:51.920724+00:00",
+      "result": {
+        "tickers_with_bars": 39
+      },
+      "ok": true,
+      "seconds": 0.04
+    },
+    "screen": {
+      "at": "2026-12-03T16:12:51.959467+00:00",
+      "result": {
+        "rows": 34
+      },
+      "ok": true,
+      "seconds": 0.04
+    },
+    "crypto": {
+      "at": "2026-12-03T16:12:51.998460+00:00",
+      "result": {
+        "assets": 4,
+        "crowded": []
+      },
+      "ok": true,
+      "seconds": 0.58
+    },
+    "calendar": {
+      "at": "2026-12-03T16:12:52.582871+00:00",
+      "result": {
+        "rows": 34,
+        "projected": 26
+      },
+      "ok": true,
+      "seconds": 0.06
+    },
+    "confirmed": {
+      "at": "2026-12-03T16:12:52.669915+00:00",
+      "result": {
+        "rows": 27,
+        "confirmed": 5
+      },
+      "ok": true,
+      "seconds": 0.01
+    },
+    "policy": {
+      "at": "2026-12-03T16:12:52.677435+00:00",
+      "result": {
+        "documents": 20,
+        "open_comment": 3
+      },
+      "ok": true,
+      "seconds": 4.62
+    },
+    "brief": {
+      "at": "2026-12-03T16:13:13.813218+00:00",
+      "result": {
+        "days": 6,
+        "kept": 0,
+        "discarded": 0,
+        "faults": [],
+        "covered_through": "2026-12-02"
+      },
+      "covered_through": "2026-12-02",
+      "ok": true,
+      "seconds": 10.04
+    },
+    "dashboard": {
+      "at": "2026-12-03T16:12:57.878713+00:00",
+      "result": {
+        "kb": 99
+      },
+      "ok": true,
+      "seconds": 0.02
+    }
+  }
+}
