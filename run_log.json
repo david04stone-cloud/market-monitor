@@ -128,95 +128,112 @@
       "ok": 9,
       "total": 9,
       "seconds": 110.5
+    },
+    {
+      "at": "2026-12-07T23:42:11.970113+00:00",
+      "stages": [
+        "edgar",
+        "prices",
+        "screen",
+        "crypto",
+        "calendar",
+        "confirmed",
+        "policy",
+        "brief",
+        "dashboard"
+      ],
+      "ok": 9,
+      "total": 9,
+      "seconds": 117.4
     }
   ],
   "stages": {
     "edgar": {
-      "at": "2026-12-04T23:40:24.998776+00:00",
+      "at": "2026-12-07T23:40:14.556088+00:00",
       "result": {
         "days": 1,
-        "filings": 0,
-        "above_threshold": 0,
-        "covered_through": "2026-12-03"
+        "filings": 3,
+        "above_threshold": 1,
+        "covered_through": "2026-12-04"
       },
-      "covered_through": "2026-12-03",
+      "covered_through": "2026-12-04",
       "ok": true,
-      "seconds": 0.77
+      "seconds": 1.5
     },
     "prices": {
-      "at": "2026-12-04T23:40:25.764959+00:00",
+      "at": "2026-12-07T23:40:16.060385+00:00",
       "result": {
         "tickers_with_bars": 39
       },
       "ok": true,
-      "seconds": 16.39
+      "seconds": 15.54
     },
     "screen": {
-      "at": "2026-12-04T23:40:42.160346+00:00",
+      "at": "2026-12-07T23:40:31.599538+00:00",
       "result": {
         "rows": 34
       },
       "ok": true,
-      "seconds": 0.04
+      "seconds": 0.02
     },
     "crypto": {
-      "at": "2026-12-04T23:40:42.195984+00:00",
+      "at": "2026-12-07T23:40:31.614915+00:00",
       "result": {
         "assets": 4,
-        "crowded": [
-          "HYPE"
-        ]
+        "crowded": []
       },
       "ok": true,
-      "seconds": 0.46
+      "seconds": 0.56
     },
     "calendar": {
-      "at": "2026-12-04T23:40:42.652493+00:00",
+      "at": "2026-12-07T23:40:32.177580+00:00",
       "result": {
         "rows": 34,
         "projected": 26
       },
       "ok": true,
-      "seconds": 13.82
+      "seconds": 11.18
     },
     "confirmed": {
-      "at": "2026-12-04T23:40:56.468385+00:00",
+      "at": "2026-12-07T23:40:43.358996+00:00",
       "result": {
         "rows": 27,
-        "confirmed": 5
+        "confirmed": 6
       },
       "ok": true,
-      "seconds": 73.14
+      "seconds": 83.87
     },
     "policy": {
-      "at": "2026-12-04T23:42:09.612768+00:00",
+      "at": "2026-12-07T23:42:07.232965+00:00",
       "result": {
-        "documents": 22,
+        "documents": 21,
         "open_comment": 3
       },
       "ok": true,
-      "seconds": 5.09
+      "seconds": 4.19
     },
     "brief": {
-      "at": "2026-12-04T23:42:14.705942+00:00",
+      "at": "2026-12-07T23:42:11.422010+00:00",
       "result": {
         "days": 1,
         "kept": 0,
         "discarded": 0,
-        "faults": [],
-        "covered_through": "2026-12-03"
+        "faults": [
+          "`edgar_8k` has delivered nothing for 107h (expected inside 96h). Check the source before trusting a quiet page."
+        ],
+        "covered_through": "2026-12-04"
       },
-      "covered_through": "2026-12-03",
+      "covered_through": "2026-12-04",
       "ok": true,
-      "seconds": 0.77
+      "seconds": 0.53
     },
     "dashboard": {
-      "at": "2026-12-04T23:42:15.471789+00:00",
+      "at": "2026-12-07T23:42:11.955964+00:00",
       "result": {
-        "kb": 101
+        "kb": 100
       },
       "ok": true,
-      "seconds": 0.04
+      "seconds": 0.01
     }
   }
 }

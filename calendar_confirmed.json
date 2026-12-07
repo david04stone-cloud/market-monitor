@@ -3,12 +3,12 @@
     "ticker": "LULU",
     "date": "2026-12-08",
     "when": "after the close",
-    "eps_forecast": "$0.98",
+    "eps_forecast": "$0.99",
     "n_estimates": 10,
     "fiscal_quarter": "Oct/2026",
     "last_year_date": "12/11/2025",
     "source": "confirmed",
-    "days_away": 4,
+    "days_away": 1,
     "note": ""
   },
   {
@@ -20,7 +20,7 @@
     "fiscal_quarter": "Oct/2026",
     "last_year_date": "12/11/2025",
     "source": "confirmed",
-    "days_away": 5,
+    "days_away": 2,
     "note": ""
   },
   {
@@ -32,7 +32,7 @@
     "fiscal_quarter": "Sep/2026",
     "last_year_date": "12/18/2025",
     "source": "confirmed",
-    "days_away": 6,
+    "days_away": 3,
     "note": ""
   },
   {
@@ -44,7 +44,7 @@
     "fiscal_quarter": "Nov/2026",
     "last_year_date": "12/17/2025",
     "source": "confirmed",
-    "days_away": 13,
+    "days_away": 10,
     "note": ""
   },
   {
@@ -56,7 +56,7 @@
     "fiscal_quarter": "Nov/2026",
     "last_year_date": "12/18/2025",
     "source": "confirmed",
-    "days_away": 13,
+    "days_away": 10,
     "note": ""
   },
   {
@@ -68,20 +68,20 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 27,
+    "days_away": 24,
     "note": "projected from past item 2.02 cadence"
   },
   {
     "ticker": "SPCX",
-    "date": "2027-01-05",
-    "when": null,
-    "eps_forecast": null,
-    "n_estimates": null,
-    "fiscal_quarter": null,
-    "last_year_date": null,
-    "source": "derived",
-    "days_away": 32,
-    "note": "projected from past item 2.02 cadence"
+    "date": "2027-01-19",
+    "when": "time not given",
+    "eps_forecast": "$0.31",
+    "n_estimates": 6,
+    "fiscal_quarter": "Dec/2026",
+    "last_year_date": "N/A",
+    "source": "confirmed",
+    "days_away": 43,
+    "note": ""
   },
   {
     "ticker": "SMCI",
@@ -92,7 +92,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 46,
+    "days_away": 43,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -104,7 +104,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 47,
+    "days_away": 44,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -116,7 +116,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 48,
+    "days_away": 45,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -128,7 +128,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 50,
+    "days_away": 47,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -140,7 +140,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 52,
+    "days_away": 49,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -152,7 +152,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 54,
+    "days_away": 51,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -164,7 +164,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 54,
+    "days_away": 51,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -176,7 +176,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 55,
+    "days_away": 52,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -188,7 +188,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 55,
+    "days_away": 52,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -200,7 +200,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 55,
+    "days_away": 52,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -212,7 +212,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 60,
+    "days_away": 57,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -224,7 +224,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 60,
+    "days_away": 57,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -236,7 +236,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 60,
+    "days_away": 57,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -248,7 +248,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 61,
+    "days_away": 58,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -260,7 +260,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 67,
+    "days_away": 64,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -272,7 +272,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 67,
+    "days_away": 64,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -284,7 +284,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 69,
+    "days_away": 66,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -296,7 +296,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 69,
+    "days_away": 66,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -308,7 +308,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 80,
+    "days_away": 77,
     "note": "projected from past item 2.02 cadence"
   },
   {
@@ -320,7 +320,7 @@
     "fiscal_quarter": null,
     "last_year_date": null,
     "source": "derived",
-    "days_away": 84,
+    "days_away": 81,
     "note": "projected from past item 2.02 cadence"
   }
 ]
